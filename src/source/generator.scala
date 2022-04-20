@@ -90,6 +90,7 @@ package object generatorTools {
                    objcDisableClassCtor: Boolean,
                    objcClosedEnums: Boolean,
                    objcStrictProtocol: Boolean,
+                   objcDefaultVisibilityAnnotation: Boolean,
                    wasmOutFolder: Option[File],
                    wasmIncludePrefix: String,
                    wasmIncludeCppPrefix: String,
